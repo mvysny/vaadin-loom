@@ -1,5 +1,10 @@
 # Vaadin Loom
 
+> **This is a prototype, kept to explain how the trick works.** To use blocking dialogs in an
+> app, use [vaadin-blocking-dialogs](https://github.com/mvysny/vaadin-blocking-dialogs) instead:
+> its `vaadin-uifiber-loom` runner grew out of this code and is where fixes go now. This repo
+> is no longer kept in sync with it.
+
 A prototype project which tries to implement Vaadin Blocking dialogs using the Java Project Loom.
 Uses [Vaadin Boot](https://github.com/mvysny/vaadin-boot). Requires Java 24+
 (compiles and mostly runs on Java 21, but deadlocks the moment anything blocks inside a

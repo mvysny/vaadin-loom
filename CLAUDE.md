@@ -6,6 +6,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Prototype that implements blocking dialogs (and generator iterators) in Vaadin Flow using Project Loom virtual threads. Vaadin Boot runs embedded Jetty from `Main.main()`; no Spring. Compiles for Java 21 but effectively requires Java 24+ (see subtlety 3 below).
 
+Frozen: the maintained successor is `../vaadin-blocking-dialogs` (its `vaadin-uifiber-loom` module). Fixes go there and are no longer ported in either direction; keep this repo readable as an explanation of the mechanism.
+
 Background reading before modifying the loom code: [Oracle's virtual-threads article](https://blogs.oracle.com/javamagazine/post/java-loom-virtual-threads-platform-threads) and [Vaadin and Blocking Dialogs](https://mvysny.github.io/vaadin-blocking-dialogs/).
 
 ## Commands
