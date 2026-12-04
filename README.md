@@ -22,7 +22,8 @@ arguments when launching `Main.java` (in Intellij: edit launch configuration, mo
 
 The reason is that we're hacking deep into virtual threads, and we need access to JVM internal stuff.
 
-See the [live demo running on v-herd](https://v-herd.eu/vaadin-loom/).
+This prototype has no live demo of its own any more. The same trick runs live as the loom demo of
+its successor, at [vaadin-blocking-dialogs.v-herd.app](https://vaadin-blocking-dialogs.v-herd.app/).
 
 # Documentation
 
